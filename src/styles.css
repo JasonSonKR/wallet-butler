@@ -21,6 +21,22 @@
     -webkit-text-size-adjust: 100%;
   }
 
+  /* 네이티브(노치·홈 바) 안전 영역. 웹에서는 env() 가 0 이라 변화 없음. 위쪽은 각 화면 루트 padding 에서 더한다. */
+  body {
+    padding-left: env(safe-area-inset-left, 0px);
+    padding-right: env(safe-area-inset-right, 0px);
+  }
+
+  /* 스크롤되는 내용이 상태바 밑으로 비치지 않게 막는 띠. 세로 스크롤 모바일에서만 높이가 생긴다. */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0 0 auto 0;
+    z-index: 40;
+    height: env(safe-area-inset-top, 0px);
+    background: var(--bg);
+  }
+
   body {
     @apply bg-bg text-ink font-sans antialiased;
     font-feature-settings: 'ss01' on;

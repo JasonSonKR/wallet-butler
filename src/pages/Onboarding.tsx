@@ -33,7 +33,7 @@ export function Onboarding() {
 
   return (
     <div className="min-h-screen bg-bg">
-      <div className="mx-auto flex min-h-screen w-full max-w-[460px] flex-col px-6 py-10 md:max-w-[560px] md:py-16">
+      <div className="mx-auto flex min-h-screen w-full max-w-[460px] flex-col px-6 pb-10 pt-[calc(2.5rem+env(safe-area-inset-top,0px))] md:max-w-[560px] md:py-16">
         <div className="mb-10 flex items-center gap-2">
           <div className="flex h-9 w-9 items-center justify-center rounded-2xl bg-lovely text-[13px] font-bold text-white">
             ♥
