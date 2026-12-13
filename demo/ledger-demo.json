@@ -1,0 +1,1854 @@
+{
+  "schema": "ll2",
+  "onboarded": true,
+  "memberName": "재우",
+  "template": "single",
+  "categories": [
+    {
+      "id": "cat_food",
+      "name": "식비",
+      "emoji": "🍚",
+      "kind": "expense",
+      "defaultEnvelopeKind": "variable"
+    },
+    {
+      "id": "cat_cafe",
+      "name": "카페",
+      "emoji": "☕",
+      "kind": "expense",
+      "defaultEnvelopeKind": "variable"
+    },
+    {
+      "id": "cat_shop",
+      "name": "쇼핑",
+      "emoji": "🛍️",
+      "kind": "expense",
+      "defaultEnvelopeKind": "variable"
+    },
+    {
+      "id": "cat_transit",
+      "name": "교통",
+      "emoji": "🚌",
+      "kind": "expense",
+      "defaultEnvelopeKind": "variable"
+    },
+    {
+      "id": "cat_med",
+      "name": "의료",
+      "emoji": "💊",
+      "kind": "expense",
+      "defaultEnvelopeKind": "variable"
+    },
+    {
+      "id": "cat_life",
+      "name": "생활",
+      "emoji": "🏠",
+      "kind": "expense",
+      "defaultEnvelopeKind": "variable"
+    },
+    {
+      "id": "cat_fun",
+      "name": "여가",
+      "emoji": "🎬",
+      "kind": "expense",
+      "defaultEnvelopeKind": "variable"
+    },
+    {
+      "id": "cat_edu",
+      "name": "교육",
+      "emoji": "📚",
+      "kind": "expense",
+      "defaultEnvelopeKind": "variable"
+    },
+    {
+      "id": "cat_event",
+      "name": "경조사",
+      "emoji": "💌",
+      "kind": "expense",
+      "defaultEnvelopeKind": "event"
+    },
+    {
+      "id": "cat_rent",
+      "name": "주거·공과금",
+      "emoji": "🏡",
+      "kind": "expense",
+      "defaultEnvelopeKind": "fixed"
+    },
+    {
+      "id": "cat_tel",
+      "name": "통신·보험",
+      "emoji": "📱",
+      "kind": "expense",
+      "defaultEnvelopeKind": "fixed"
+    },
+    {
+      "id": "cat_etc",
+      "name": "기타",
+      "emoji": "✨",
+      "kind": "expense",
+      "defaultEnvelopeKind": "variable"
+    },
+    {
+      "id": "cat_income",
+      "name": "월급",
+      "emoji": "💜",
+      "kind": "income",
+      "defaultEnvelopeKind": "variable"
+    },
+    {
+      "id": "cat_income_etc",
+      "name": "기타 수입",
+      "emoji": "💸",
+      "kind": "income",
+      "defaultEnvelopeKind": "variable"
+    }
+  ],
+  "tags": [
+    {
+      "id": "tag_spree",
+      "name": "지름신",
+      "emoji": "👻",
+      "system": true
+    },
+    {
+      "id": "tag_gift",
+      "name": "경조사",
+      "emoji": "💌",
+      "system": true
+    },
+    {
+      "id": "tag_travel",
+      "name": "여행",
+      "emoji": "✈️",
+      "system": true
+    },
+    {
+      "id": "tag_urge",
+      "name": "충동",
+      "emoji": "🛍️",
+      "system": true
+    },
+    {
+      "id": "tag_etc",
+      "name": "기타",
+      "emoji": "✨",
+      "system": true
+    }
+  ],
+  "envelopes": [
+    {
+      "id": "env_fixed",
+      "name": "고정 생활비",
+      "kind": "fixed",
+      "plannedAmount": 1250000,
+      "startsOn": "2026-01-01",
+      "source": "template"
+    },
+    {
+      "id": "env_variable",
+      "name": "변동 생활비",
+      "kind": "variable",
+      "plannedAmount": 1400000,
+      "startsOn": "2026-01-01",
+      "source": "template"
+    },
+    {
+      "id": "env_event",
+      "name": "이벤트·경조사",
+      "kind": "event",
+      "plannedAmount": 200000,
+      "startsOn": "2026-01-01",
+      "source": "template"
+    },
+    {
+      "id": "env_pot",
+      "name": "돌발 충당금",
+      "kind": "impulse_pot",
+      "plannedAmount": 150000,
+      "startsOn": "2026-09-01",
+      "source": "template"
+    },
+    {
+      "id": "env_invest",
+      "name": "투자·저축",
+      "kind": "invest",
+      "plannedAmount": 1500000,
+      "startsOn": "2026-01-01",
+      "source": "template",
+      "note": "이체로 넣은 돈은 소비로 잡지 않아요"
+    }
+  ],
+  "envelopeMonths": {},
+  "txns": [
+    {
+      "id": "demo_067",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-05-16T12:00:00.000Z",
+      "updatedAt": "2026-05-16T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-05-16",
+      "amount": 100000,
+      "envelopeId": "env_event",
+      "categoryId": "cat_event",
+      "merchant": "김○○ 결혼식"
+    },
+    {
+      "id": "demo_068",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-08-22T12:00:00.000Z",
+      "updatedAt": "2026-08-22T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-08-22",
+      "amount": 50000,
+      "envelopeId": "env_event",
+      "categoryId": "cat_event",
+      "merchant": "이○○ 돌잔치"
+    },
+    {
+      "id": "demo_002",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-09-01T12:00:00.000Z",
+      "updatedAt": "2026-09-01T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-09-01",
+      "amount": 780000,
+      "envelopeId": "env_fixed",
+      "categoryId": "cat_rent",
+      "merchant": "래미안 관리비"
+    },
+    {
+      "id": "demo_006",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-09-02T12:00:00.000Z",
+      "updatedAt": "2026-09-02T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-09-02",
+      "amount": 212000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_food",
+      "merchant": "이마트"
+    },
+    {
+      "id": "demo_007",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-09-03T12:00:00.000Z",
+      "updatedAt": "2026-09-03T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-09-03",
+      "amount": 12600,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_cafe",
+      "merchant": "스타벅스"
+    },
+    {
+      "id": "demo_003",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-09-05T12:00:00.000Z",
+      "updatedAt": "2026-09-05T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-09-05",
+      "amount": 96000,
+      "envelopeId": "env_fixed",
+      "categoryId": "cat_tel",
+      "merchant": "SKT"
+    },
+    {
+      "id": "demo_004",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-09-05T12:00:00.000Z",
+      "updatedAt": "2026-09-05T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-09-05",
+      "amount": 124000,
+      "envelopeId": "env_fixed",
+      "categoryId": "cat_tel",
+      "merchant": "삼성화재"
+    },
+    {
+      "id": "demo_008",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-09-05T12:00:00.000Z",
+      "updatedAt": "2026-09-05T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-09-05",
+      "amount": 160000,
+      "envelopeId": "env_fixed",
+      "categoryId": "cat_edu",
+      "merchant": "리아 학원"
+    },
+    {
+      "id": "demo_005",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-09-07T12:00:00.000Z",
+      "updatedAt": "2026-09-07T12:00:00.000Z",
+      "kind": "transfer",
+      "occurredOn": "2026-09-07",
+      "amount": 1500000,
+      "toAccountId": "acc_sec",
+      "merchant": "직투 입금"
+    },
+    {
+      "id": "demo_009",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-09-08T12:00:00.000Z",
+      "updatedAt": "2026-09-08T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-09-08",
+      "amount": 78000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_transit",
+      "merchant": "주유소"
+    },
+    {
+      "id": "demo_001",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-09-10T12:00:00.000Z",
+      "updatedAt": "2026-09-10T12:00:00.000Z",
+      "kind": "income",
+      "occurredOn": "2026-09-10",
+      "amount": 6200000,
+      "categoryId": "cat_income",
+      "merchant": "월급"
+    },
+    {
+      "id": "demo_010",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-09-11T12:00:00.000Z",
+      "updatedAt": "2026-09-11T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-09-11",
+      "amount": 24300,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_food",
+      "merchant": "배달의민족"
+    },
+    {
+      "id": "demo_011",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-09-14T12:00:00.000Z",
+      "updatedAt": "2026-09-14T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-09-14",
+      "amount": 46000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_life",
+      "merchant": "쿠팡"
+    },
+    {
+      "id": "demo_012",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-09-18T12:00:00.000Z",
+      "updatedAt": "2026-09-18T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-09-18",
+      "amount": 18000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_med",
+      "merchant": "약국"
+    },
+    {
+      "id": "demo_069",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-09-20T12:00:00.000Z",
+      "updatedAt": "2026-09-20T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-09-20",
+      "amount": 76000,
+      "envelopeId": "env_pot",
+      "tagId": "tag_travel",
+      "stage": "classified",
+      "merchant": "여행 준비",
+      "categoryId": "cat_shop"
+    },
+    {
+      "id": "demo_013",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-09-22T12:00:00.000Z",
+      "updatedAt": "2026-09-22T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-09-22",
+      "amount": 28000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_fun",
+      "merchant": "CGV"
+    },
+    {
+      "id": "demo_014",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-09-27T12:00:00.000Z",
+      "updatedAt": "2026-09-27T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-09-27",
+      "amount": 156000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_food",
+      "merchant": "이마트"
+    },
+    {
+      "id": "demo_015",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-09-29T12:00:00.000Z",
+      "updatedAt": "2026-09-29T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-09-29",
+      "amount": 35000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_life",
+      "merchant": "미용실"
+    },
+    {
+      "id": "demo_016",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-09-30T12:00:00.000Z",
+      "updatedAt": "2026-09-30T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-09-30",
+      "amount": 55000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_transit",
+      "merchant": "지하철"
+    },
+    {
+      "id": "demo_018",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-10-01T12:00:00.000Z",
+      "updatedAt": "2026-10-01T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-10-01",
+      "amount": 780000,
+      "envelopeId": "env_fixed",
+      "categoryId": "cat_rent",
+      "merchant": "래미안 관리비"
+    },
+    {
+      "id": "demo_022",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-10-02T12:00:00.000Z",
+      "updatedAt": "2026-10-02T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-10-02",
+      "amount": 198000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_food",
+      "merchant": "이마트"
+    },
+    {
+      "id": "demo_023",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-10-04T12:00:00.000Z",
+      "updatedAt": "2026-10-04T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-10-04",
+      "amount": 9800,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_cafe",
+      "merchant": "스타벅스"
+    },
+    {
+      "id": "demo_019",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-10-05T12:00:00.000Z",
+      "updatedAt": "2026-10-05T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-10-05",
+      "amount": 96000,
+      "envelopeId": "env_fixed",
+      "categoryId": "cat_tel",
+      "merchant": "SKT"
+    },
+    {
+      "id": "demo_020",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-10-05T12:00:00.000Z",
+      "updatedAt": "2026-10-05T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-10-05",
+      "amount": 124000,
+      "envelopeId": "env_fixed",
+      "categoryId": "cat_tel",
+      "merchant": "삼성화재"
+    },
+    {
+      "id": "demo_024",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-10-05T12:00:00.000Z",
+      "updatedAt": "2026-10-05T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-10-05",
+      "amount": 160000,
+      "envelopeId": "env_fixed",
+      "categoryId": "cat_edu",
+      "merchant": "리아 학원"
+    },
+    {
+      "id": "demo_021",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-10-07T12:00:00.000Z",
+      "updatedAt": "2026-10-07T12:00:00.000Z",
+      "kind": "transfer",
+      "occurredOn": "2026-10-07",
+      "amount": 1500000,
+      "toAccountId": "acc_sec",
+      "merchant": "직투 입금"
+    },
+    {
+      "id": "demo_025",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-10-07T12:00:00.000Z",
+      "updatedAt": "2026-10-07T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-10-07",
+      "amount": 82000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_transit",
+      "merchant": "주유소"
+    },
+    {
+      "id": "demo_017",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-10-10T12:00:00.000Z",
+      "updatedAt": "2026-10-10T12:00:00.000Z",
+      "kind": "income",
+      "occurredOn": "2026-10-10",
+      "amount": 6200000,
+      "categoryId": "cat_income",
+      "merchant": "월급"
+    },
+    {
+      "id": "demo_026",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-10-10T12:00:00.000Z",
+      "updatedAt": "2026-10-10T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-10-10",
+      "amount": 31500,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_food",
+      "merchant": "배달의민족"
+    },
+    {
+      "id": "demo_070",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-10-12T12:00:00.000Z",
+      "updatedAt": "2026-10-12T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-10-12",
+      "amount": 54000,
+      "envelopeId": "env_pot",
+      "tagId": "tag_spree",
+      "stage": "classified",
+      "merchant": "쿠팡",
+      "categoryId": "cat_shop"
+    },
+    {
+      "id": "demo_027",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-10-13T12:00:00.000Z",
+      "updatedAt": "2026-10-13T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-10-13",
+      "amount": 43000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_life",
+      "merchant": "올리브영"
+    },
+    {
+      "id": "demo_028",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-10-16T12:00:00.000Z",
+      "updatedAt": "2026-10-16T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-10-16",
+      "amount": 32000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_med",
+      "merchant": "병원"
+    },
+    {
+      "id": "demo_029",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-10-19T12:00:00.000Z",
+      "updatedAt": "2026-10-19T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-10-19",
+      "amount": 174000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_food",
+      "merchant": "이마트"
+    },
+    {
+      "id": "demo_030",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-10-23T12:00:00.000Z",
+      "updatedAt": "2026-10-23T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-10-23",
+      "amount": 17000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_fun",
+      "merchant": "넷플릭스"
+    },
+    {
+      "id": "demo_071",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-10-24T12:00:00.000Z",
+      "updatedAt": "2026-10-24T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-10-24",
+      "amount": 140000,
+      "envelopeId": "env_pot",
+      "tagId": "tag_travel",
+      "stage": "classified",
+      "merchant": "제주항공",
+      "categoryId": "cat_shop"
+    },
+    {
+      "id": "demo_031",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-10-26T12:00:00.000Z",
+      "updatedAt": "2026-10-26T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-10-26",
+      "amount": 24500,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_cafe",
+      "merchant": "카페"
+    },
+    {
+      "id": "demo_032",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-10-29T12:00:00.000Z",
+      "updatedAt": "2026-10-29T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-10-29",
+      "amount": 35000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_life",
+      "merchant": "미용실"
+    },
+    {
+      "id": "demo_033",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-10-31T12:00:00.000Z",
+      "updatedAt": "2026-10-31T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-10-31",
+      "amount": 57200,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_transit",
+      "merchant": "지하철"
+    },
+    {
+      "id": "demo_035",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-01T12:00:00.000Z",
+      "updatedAt": "2026-11-01T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-11-01",
+      "amount": 780000,
+      "envelopeId": "env_fixed",
+      "categoryId": "cat_rent",
+      "merchant": "래미안 관리비"
+    },
+    {
+      "id": "demo_039",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-01T12:00:00.000Z",
+      "updatedAt": "2026-11-01T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-11-01",
+      "amount": 224000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_food",
+      "merchant": "이마트"
+    },
+    {
+      "id": "demo_040",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-03T12:00:00.000Z",
+      "updatedAt": "2026-11-03T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-11-03",
+      "amount": 14700,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_cafe",
+      "merchant": "스타벅스"
+    },
+    {
+      "id": "demo_036",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-05T12:00:00.000Z",
+      "updatedAt": "2026-11-05T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-11-05",
+      "amount": 96000,
+      "envelopeId": "env_fixed",
+      "categoryId": "cat_tel",
+      "merchant": "SKT"
+    },
+    {
+      "id": "demo_037",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-05T12:00:00.000Z",
+      "updatedAt": "2026-11-05T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-11-05",
+      "amount": 124000,
+      "envelopeId": "env_fixed",
+      "categoryId": "cat_tel",
+      "merchant": "삼성화재"
+    },
+    {
+      "id": "demo_041",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-05T12:00:00.000Z",
+      "updatedAt": "2026-11-05T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-11-05",
+      "amount": 160000,
+      "envelopeId": "env_fixed",
+      "categoryId": "cat_edu",
+      "merchant": "리아 학원"
+    },
+    {
+      "id": "demo_042",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-06T12:00:00.000Z",
+      "updatedAt": "2026-11-06T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-11-06",
+      "amount": 76000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_transit",
+      "merchant": "주유소"
+    },
+    {
+      "id": "demo_038",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-07T12:00:00.000Z",
+      "updatedAt": "2026-11-07T12:00:00.000Z",
+      "kind": "transfer",
+      "occurredOn": "2026-11-07",
+      "amount": 1500000,
+      "toAccountId": "acc_sec",
+      "merchant": "직투 입금"
+    },
+    {
+      "id": "demo_043",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-09T12:00:00.000Z",
+      "updatedAt": "2026-11-09T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-11-09",
+      "amount": 28900,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_food",
+      "merchant": "배달의민족"
+    },
+    {
+      "id": "demo_034",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-10T12:00:00.000Z",
+      "updatedAt": "2026-11-10T12:00:00.000Z",
+      "kind": "income",
+      "occurredOn": "2026-11-10",
+      "amount": 6200000,
+      "categoryId": "cat_income",
+      "merchant": "월급"
+    },
+    {
+      "id": "demo_072",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-10T12:00:00.000Z",
+      "updatedAt": "2026-11-10T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-11-10",
+      "amount": 68000,
+      "envelopeId": "env_pot",
+      "tagId": "tag_spree",
+      "stage": "classified",
+      "merchant": "신세계백화점",
+      "categoryId": "cat_shop"
+    },
+    {
+      "id": "demo_044",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-12T12:00:00.000Z",
+      "updatedAt": "2026-11-12T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-11-12",
+      "amount": 58000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_life",
+      "merchant": "쿠팡"
+    },
+    {
+      "id": "demo_045",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-15T12:00:00.000Z",
+      "updatedAt": "2026-11-15T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-11-15",
+      "amount": 24000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_med",
+      "merchant": "병원"
+    },
+    {
+      "id": "demo_046",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-17T12:00:00.000Z",
+      "updatedAt": "2026-11-17T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-11-17",
+      "amount": 182000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_food",
+      "merchant": "이마트"
+    },
+    {
+      "id": "demo_073",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-18T12:00:00.000Z",
+      "updatedAt": "2026-11-18T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-11-18",
+      "amount": 130000,
+      "envelopeId": "env_pot",
+      "tagId": "tag_urge",
+      "stage": "classified",
+      "merchant": "배달의민족",
+      "categoryId": "cat_shop"
+    },
+    {
+      "id": "demo_047",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-20T12:00:00.000Z",
+      "updatedAt": "2026-11-20T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-11-20",
+      "amount": 32000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_fun",
+      "merchant": "영화"
+    },
+    {
+      "id": "demo_048",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-23T12:00:00.000Z",
+      "updatedAt": "2026-11-23T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-11-23",
+      "amount": 31200,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_cafe",
+      "merchant": "카페"
+    },
+    {
+      "id": "demo_049",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-25T12:00:00.000Z",
+      "updatedAt": "2026-11-25T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-11-25",
+      "amount": 35000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_life",
+      "merchant": "미용실"
+    },
+    {
+      "id": "demo_050",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-28T12:00:00.000Z",
+      "updatedAt": "2026-11-28T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-11-28",
+      "amount": 56800,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_transit",
+      "merchant": "지하철"
+    },
+    {
+      "id": "demo_074",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-11-28T12:00:00.000Z",
+      "updatedAt": "2026-11-28T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-11-28",
+      "amount": 210000,
+      "envelopeId": "env_pot",
+      "tagId": "tag_travel",
+      "stage": "classified",
+      "merchant": "호텔",
+      "categoryId": "cat_shop"
+    },
+    {
+      "id": "demo_052",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-01T12:00:00.000Z",
+      "updatedAt": "2026-12-01T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-12-01",
+      "amount": 780000,
+      "envelopeId": "env_fixed",
+      "categoryId": "cat_rent",
+      "merchant": "래미안 관리비"
+    },
+    {
+      "id": "demo_056",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-01T12:00:00.000Z",
+      "updatedAt": "2026-12-01T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-12-01",
+      "amount": 96000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_food",
+      "merchant": "이마트"
+    },
+    {
+      "id": "demo_057",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-02T12:00:00.000Z",
+      "updatedAt": "2026-12-02T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-12-02",
+      "amount": 84000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_food",
+      "merchant": "이마트"
+    },
+    {
+      "id": "demo_058",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-03T12:00:00.000Z",
+      "updatedAt": "2026-12-03T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-12-03",
+      "amount": 6300,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_cafe",
+      "merchant": "스타벅스"
+    },
+    {
+      "id": "demo_059",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-04T12:00:00.000Z",
+      "updatedAt": "2026-12-04T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-12-04",
+      "amount": 55000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_transit",
+      "merchant": "주유소"
+    },
+    {
+      "id": "demo_063",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-04T12:00:00.000Z",
+      "updatedAt": "2026-12-04T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-12-04",
+      "amount": 18000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_med",
+      "merchant": "약국"
+    },
+    {
+      "id": "demo_053",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-05T12:00:00.000Z",
+      "updatedAt": "2026-12-05T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-12-05",
+      "amount": 96000,
+      "envelopeId": "env_fixed",
+      "categoryId": "cat_tel",
+      "merchant": "SKT"
+    },
+    {
+      "id": "demo_054",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-05T12:00:00.000Z",
+      "updatedAt": "2026-12-05T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-12-05",
+      "amount": 124000,
+      "envelopeId": "env_fixed",
+      "categoryId": "cat_tel",
+      "merchant": "삼성화재"
+    },
+    {
+      "id": "demo_060",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-05T12:00:00.000Z",
+      "updatedAt": "2026-12-05T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-12-05",
+      "amount": 160000,
+      "envelopeId": "env_fixed",
+      "categoryId": "cat_edu",
+      "merchant": "리아 학원"
+    },
+    {
+      "id": "demo_075",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-06T12:00:00.000Z",
+      "updatedAt": "2026-12-06T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-12-06",
+      "amount": 18500,
+      "envelopeId": "env_pot",
+      "stage": "observed",
+      "merchant": "배달의민족",
+      "categoryId": "cat_shop"
+    },
+    {
+      "id": "demo_055",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-07T12:00:00.000Z",
+      "updatedAt": "2026-12-07T12:00:00.000Z",
+      "kind": "transfer",
+      "occurredOn": "2026-12-07",
+      "amount": 1500000,
+      "toAccountId": "acc_sec",
+      "merchant": "직투 입금"
+    },
+    {
+      "id": "demo_061",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-07T12:00:00.000Z",
+      "updatedAt": "2026-12-07T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-12-07",
+      "amount": 22000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_life",
+      "merchant": "쿠팡"
+    },
+    {
+      "id": "demo_062",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-08T12:00:00.000Z",
+      "updatedAt": "2026-12-08T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-12-08",
+      "amount": 12000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_food",
+      "merchant": "김밥천국"
+    },
+    {
+      "id": "demo_076",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-09T12:00:00.000Z",
+      "updatedAt": "2026-12-09T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-12-09",
+      "amount": 100000,
+      "envelopeId": "env_pot",
+      "tagId": "tag_gift",
+      "stage": "classified",
+      "merchant": "경조사",
+      "categoryId": "cat_event"
+    },
+    {
+      "id": "demo_051",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-10T12:00:00.000Z",
+      "updatedAt": "2026-12-10T12:00:00.000Z",
+      "kind": "income",
+      "occurredOn": "2026-12-10",
+      "amount": 6200000,
+      "categoryId": "cat_income",
+      "merchant": "월급"
+    },
+    {
+      "id": "demo_077",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-10T12:00:00.000Z",
+      "updatedAt": "2026-12-10T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-12-10",
+      "amount": 39000,
+      "envelopeId": "env_pot",
+      "tagId": "tag_spree",
+      "stage": "classified",
+      "merchant": "무신사",
+      "categoryId": "cat_shop"
+    },
+    {
+      "id": "demo_064",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-11T12:00:00.000Z",
+      "updatedAt": "2026-12-11T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-12-11",
+      "amount": 9800,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_food",
+      "merchant": "편의점"
+    },
+    {
+      "id": "demo_078",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-11T12:00:00.000Z",
+      "updatedAt": "2026-12-11T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-12-11",
+      "amount": 31000,
+      "envelopeId": "env_pot",
+      "stage": "observed",
+      "merchant": "올리브영",
+      "categoryId": "cat_shop"
+    },
+    {
+      "id": "demo_065",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-12T12:00:00.000Z",
+      "updatedAt": "2026-12-12T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-12-12",
+      "amount": 5500,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_cafe",
+      "merchant": "커피"
+    },
+    {
+      "id": "demo_066",
+      "status": "posted",
+      "memberName": "재우",
+      "createdAt": "2026-12-13T12:00:00.000Z",
+      "updatedAt": "2026-12-13T12:00:00.000Z",
+      "kind": "expense",
+      "occurredOn": "2026-12-13",
+      "amount": 35000,
+      "envelopeId": "env_variable",
+      "categoryId": "cat_life",
+      "merchant": "미용실"
+    }
+  ],
+  "promotions": [],
+  "dismissals": [],
+  "accounts": [
+    {
+      "id": "acc_kb",
+      "name": "카카오뱅크 입출금",
+      "kind": "checking",
+      "institution": "카카오뱅크",
+      "isLiability": false,
+      "includeInNetworth": true
+    },
+    {
+      "id": "acc_woori",
+      "name": "우리카드",
+      "kind": "card",
+      "institution": "우리카드",
+      "isLiability": true,
+      "includeInNetworth": true
+    },
+    {
+      "id": "acc_sec",
+      "name": "미래에셋 직투",
+      "kind": "securities",
+      "institution": "미래에셋",
+      "isLiability": false,
+      "includeInNetworth": true
+    },
+    {
+      "id": "acc_isa",
+      "name": "ISA",
+      "kind": "securities",
+      "institution": "미래에셋",
+      "isLiability": false,
+      "includeInNetworth": true
+    },
+    {
+      "id": "acc_pension",
+      "name": "연금저축",
+      "kind": "pension",
+      "institution": "미래에셋",
+      "isLiability": false,
+      "includeInNetworth": true
+    },
+    {
+      "id": "acc_irp",
+      "name": "IRP",
+      "kind": "pension",
+      "institution": "삼성증권",
+      "isLiability": false,
+      "includeInNetworth": true
+    },
+    {
+      "id": "acc_home",
+      "name": "자택",
+      "kind": "real_estate",
+      "institution": "분당",
+      "isLiability": false,
+      "includeInNetworth": true
+    },
+    {
+      "id": "acc_loan",
+      "name": "주택담보대출",
+      "kind": "loan",
+      "institution": "국민은행",
+      "isLiability": true,
+      "includeInNetworth": true
+    }
+  ],
+  "snapshots": [
+    {
+      "id": "snap_acc_kb_2026-01",
+      "accountId": "acc_kb",
+      "asOf": "2026-01-28",
+      "balance": 2600000
+    },
+    {
+      "id": "snap_acc_woori_2026-01",
+      "accountId": "acc_woori",
+      "asOf": "2026-01-28",
+      "balance": 960000
+    },
+    {
+      "id": "snap_acc_sec_2026-01",
+      "accountId": "acc_sec",
+      "asOf": "2026-01-28",
+      "balance": 15200000
+    },
+    {
+      "id": "snap_acc_isa_2026-01",
+      "accountId": "acc_isa",
+      "asOf": "2026-01-28",
+      "balance": 9000000
+    },
+    {
+      "id": "snap_acc_pension_2026-01",
+      "accountId": "acc_pension",
+      "asOf": "2026-01-28",
+      "balance": 11200000
+    },
+    {
+      "id": "snap_acc_irp_2026-01",
+      "accountId": "acc_irp",
+      "asOf": "2026-01-28",
+      "balance": 5600000
+    },
+    {
+      "id": "snap_acc_home_2026-01",
+      "accountId": "acc_home",
+      "asOf": "2026-01-28",
+      "balance": 480000000
+    },
+    {
+      "id": "snap_acc_loan_2026-01",
+      "accountId": "acc_loan",
+      "asOf": "2026-01-28",
+      "balance": 216000000
+    },
+    {
+      "id": "snap_acc_kb_2026-02",
+      "accountId": "acc_kb",
+      "asOf": "2026-02-28",
+      "balance": 2642000
+    },
+    {
+      "id": "snap_acc_woori_2026-02",
+      "accountId": "acc_woori",
+      "asOf": "2026-02-28",
+      "balance": 1080000
+    },
+    {
+      "id": "snap_acc_sec_2026-02",
+      "accountId": "acc_sec",
+      "asOf": "2026-02-28",
+      "balance": 15540000
+    },
+    {
+      "id": "snap_acc_isa_2026-02",
+      "accountId": "acc_isa",
+      "asOf": "2026-02-28",
+      "balance": 9085000
+    },
+    {
+      "id": "snap_acc_pension_2026-02",
+      "accountId": "acc_pension",
+      "asOf": "2026-02-28",
+      "balance": 11345000
+    },
+    {
+      "id": "snap_acc_irp_2026-02",
+      "accountId": "acc_irp",
+      "asOf": "2026-02-28",
+      "balance": 5672000
+    },
+    {
+      "id": "snap_acc_home_2026-02",
+      "accountId": "acc_home",
+      "asOf": "2026-02-28",
+      "balance": 480000000
+    },
+    {
+      "id": "snap_acc_loan_2026-02",
+      "accountId": "acc_loan",
+      "asOf": "2026-02-28",
+      "balance": 215480000
+    },
+    {
+      "id": "snap_acc_kb_2026-03",
+      "accountId": "acc_kb",
+      "asOf": "2026-03-28",
+      "balance": 2684000
+    },
+    {
+      "id": "snap_acc_woori_2026-03",
+      "accountId": "acc_woori",
+      "asOf": "2026-03-28",
+      "balance": 1200000
+    },
+    {
+      "id": "snap_acc_sec_2026-03",
+      "accountId": "acc_sec",
+      "asOf": "2026-03-28",
+      "balance": 15880000
+    },
+    {
+      "id": "snap_acc_isa_2026-03",
+      "accountId": "acc_isa",
+      "asOf": "2026-03-28",
+      "balance": 9170000
+    },
+    {
+      "id": "snap_acc_pension_2026-03",
+      "accountId": "acc_pension",
+      "asOf": "2026-03-28",
+      "balance": 11490000
+    },
+    {
+      "id": "snap_acc_irp_2026-03",
+      "accountId": "acc_irp",
+      "asOf": "2026-03-28",
+      "balance": 5744000
+    },
+    {
+      "id": "snap_acc_home_2026-03",
+      "accountId": "acc_home",
+      "asOf": "2026-03-28",
+      "balance": 480000000
+    },
+    {
+      "id": "snap_acc_loan_2026-03",
+      "accountId": "acc_loan",
+      "asOf": "2026-03-28",
+      "balance": 214960000
+    },
+    {
+      "id": "snap_acc_kb_2026-04",
+      "accountId": "acc_kb",
+      "asOf": "2026-04-28",
+      "balance": 2726000
+    },
+    {
+      "id": "snap_acc_woori_2026-04",
+      "accountId": "acc_woori",
+      "asOf": "2026-04-28",
+      "balance": 960000
+    },
+    {
+      "id": "snap_acc_sec_2026-04",
+      "accountId": "acc_sec",
+      "asOf": "2026-04-28",
+      "balance": 16220000
+    },
+    {
+      "id": "snap_acc_isa_2026-04",
+      "accountId": "acc_isa",
+      "asOf": "2026-04-28",
+      "balance": 9255000
+    },
+    {
+      "id": "snap_acc_pension_2026-04",
+      "accountId": "acc_pension",
+      "asOf": "2026-04-28",
+      "balance": 11635000
+    },
+    {
+      "id": "snap_acc_irp_2026-04",
+      "accountId": "acc_irp",
+      "asOf": "2026-04-28",
+      "balance": 5816000
+    },
+    {
+      "id": "snap_acc_home_2026-04",
+      "accountId": "acc_home",
+      "asOf": "2026-04-28",
+      "balance": 480000000
+    },
+    {
+      "id": "snap_acc_loan_2026-04",
+      "accountId": "acc_loan",
+      "asOf": "2026-04-28",
+      "balance": 214440000
+    },
+    {
+      "id": "snap_acc_kb_2026-05",
+      "accountId": "acc_kb",
+      "asOf": "2026-05-28",
+      "balance": 2768000
+    },
+    {
+      "id": "snap_acc_woori_2026-05",
+      "accountId": "acc_woori",
+      "asOf": "2026-05-28",
+      "balance": 1080000
+    },
+    {
+      "id": "snap_acc_sec_2026-05",
+      "accountId": "acc_sec",
+      "asOf": "2026-05-28",
+      "balance": 16560000
+    },
+    {
+      "id": "snap_acc_isa_2026-05",
+      "accountId": "acc_isa",
+      "asOf": "2026-05-28",
+      "balance": 9340000
+    },
+    {
+      "id": "snap_acc_pension_2026-05",
+      "accountId": "acc_pension",
+      "asOf": "2026-05-28",
+      "balance": 11780000
+    },
+    {
+      "id": "snap_acc_irp_2026-05",
+      "accountId": "acc_irp",
+      "asOf": "2026-05-28",
+      "balance": 5888000
+    },
+    {
+      "id": "snap_acc_home_2026-05",
+      "accountId": "acc_home",
+      "asOf": "2026-05-28",
+      "balance": 480000000
+    },
+    {
+      "id": "snap_acc_loan_2026-05",
+      "accountId": "acc_loan",
+      "asOf": "2026-05-28",
+      "balance": 213920000
+    },
+    {
+      "id": "snap_acc_kb_2026-06",
+      "accountId": "acc_kb",
+      "asOf": "2026-06-28",
+      "balance": 2810000
+    },
+    {
+      "id": "snap_acc_woori_2026-06",
+      "accountId": "acc_woori",
+      "asOf": "2026-06-28",
+      "balance": 1200000
+    },
+    {
+      "id": "snap_acc_sec_2026-06",
+      "accountId": "acc_sec",
+      "asOf": "2026-06-28",
+      "balance": 16900000
+    },
+    {
+      "id": "snap_acc_isa_2026-06",
+      "accountId": "acc_isa",
+      "asOf": "2026-06-28",
+      "balance": 9425000
+    },
+    {
+      "id": "snap_acc_pension_2026-06",
+      "accountId": "acc_pension",
+      "asOf": "2026-06-28",
+      "balance": 11925000
+    },
+    {
+      "id": "snap_acc_irp_2026-06",
+      "accountId": "acc_irp",
+      "asOf": "2026-06-28",
+      "balance": 5960000
+    },
+    {
+      "id": "snap_acc_home_2026-06",
+      "accountId": "acc_home",
+      "asOf": "2026-06-28",
+      "balance": 480000000
+    },
+    {
+      "id": "snap_acc_loan_2026-06",
+      "accountId": "acc_loan",
+      "asOf": "2026-06-28",
+      "balance": 213400000
+    },
+    {
+      "id": "snap_acc_kb_2026-07",
+      "accountId": "acc_kb",
+      "asOf": "2026-07-28",
+      "balance": 2852000
+    },
+    {
+      "id": "snap_acc_woori_2026-07",
+      "accountId": "acc_woori",
+      "asOf": "2026-07-28",
+      "balance": 960000
+    },
+    {
+      "id": "snap_acc_sec_2026-07",
+      "accountId": "acc_sec",
+      "asOf": "2026-07-28",
+      "balance": 17240000
+    },
+    {
+      "id": "snap_acc_isa_2026-07",
+      "accountId": "acc_isa",
+      "asOf": "2026-07-28",
+      "balance": 9510000
+    },
+    {
+      "id": "snap_acc_pension_2026-07",
+      "accountId": "acc_pension",
+      "asOf": "2026-07-28",
+      "balance": 12070000
+    },
+    {
+      "id": "snap_acc_irp_2026-07",
+      "accountId": "acc_irp",
+      "asOf": "2026-07-28",
+      "balance": 6032000
+    },
+    {
+      "id": "snap_acc_home_2026-07",
+      "accountId": "acc_home",
+      "asOf": "2026-07-28",
+      "balance": 480000000
+    },
+    {
+      "id": "snap_acc_loan_2026-07",
+      "accountId": "acc_loan",
+      "asOf": "2026-07-28",
+      "balance": 212880000
+    },
+    {
+      "id": "snap_acc_kb_2026-08",
+      "accountId": "acc_kb",
+      "asOf": "2026-08-28",
+      "balance": 2894000
+    },
+    {
+      "id": "snap_acc_woori_2026-08",
+      "accountId": "acc_woori",
+      "asOf": "2026-08-28",
+      "balance": 1080000
+    },
+    {
+      "id": "snap_acc_sec_2026-08",
+      "accountId": "acc_sec",
+      "asOf": "2026-08-28",
+      "balance": 17580000
+    },
+    {
+      "id": "snap_acc_isa_2026-08",
+      "accountId": "acc_isa",
+      "asOf": "2026-08-28",
+      "balance": 9595000
+    },
+    {
+      "id": "snap_acc_pension_2026-08",
+      "accountId": "acc_pension",
+      "asOf": "2026-08-28",
+      "balance": 12215000
+    },
+    {
+      "id": "snap_acc_irp_2026-08",
+      "accountId": "acc_irp",
+      "asOf": "2026-08-28",
+      "balance": 6104000
+    },
+    {
+      "id": "snap_acc_home_2026-08",
+      "accountId": "acc_home",
+      "asOf": "2026-08-28",
+      "balance": 480000000
+    },
+    {
+      "id": "snap_acc_loan_2026-08",
+      "accountId": "acc_loan",
+      "asOf": "2026-08-28",
+      "balance": 212360000
+    },
+    {
+      "id": "snap_acc_kb_2026-09",
+      "accountId": "acc_kb",
+      "asOf": "2026-09-28",
+      "balance": 2936000
+    },
+    {
+      "id": "snap_acc_woori_2026-09",
+      "accountId": "acc_woori",
+      "asOf": "2026-09-28",
+      "balance": 1200000
+    },
+    {
+      "id": "snap_acc_sec_2026-09",
+      "accountId": "acc_sec",
+      "asOf": "2026-09-28",
+      "balance": 17920000
+    },
+    {
+      "id": "snap_acc_isa_2026-09",
+      "accountId": "acc_isa",
+      "asOf": "2026-09-28",
+      "balance": 9680000
+    },
+    {
+      "id": "snap_acc_pension_2026-09",
+      "accountId": "acc_pension",
+      "asOf": "2026-09-28",
+      "balance": 12360000
+    },
+    {
+      "id": "snap_acc_irp_2026-09",
+      "accountId": "acc_irp",
+      "asOf": "2026-09-28",
+      "balance": 6176000
+    },
+    {
+      "id": "snap_acc_home_2026-09",
+      "accountId": "acc_home",
+      "asOf": "2026-09-28",
+      "balance": 480000000
+    },
+    {
+      "id": "snap_acc_loan_2026-09",
+      "accountId": "acc_loan",
+      "asOf": "2026-09-28",
+      "balance": 211840000
+    },
+    {
+      "id": "snap_acc_kb_2026-10",
+      "accountId": "acc_kb",
+      "asOf": "2026-10-28",
+      "balance": 2978000
+    },
+    {
+      "id": "snap_acc_woori_2026-10",
+      "accountId": "acc_woori",
+      "asOf": "2026-10-28",
+      "balance": 960000
+    },
+    {
+      "id": "snap_acc_sec_2026-10",
+      "accountId": "acc_sec",
+      "asOf": "2026-10-28",
+      "balance": 18260000
+    },
+    {
+      "id": "snap_acc_isa_2026-10",
+      "accountId": "acc_isa",
+      "asOf": "2026-10-28",
+      "balance": 9765000
+    },
+    {
+      "id": "snap_acc_pension_2026-10",
+      "accountId": "acc_pension",
+      "asOf": "2026-10-28",
+      "balance": 12505000
+    },
+    {
+      "id": "snap_acc_irp_2026-10",
+      "accountId": "acc_irp",
+      "asOf": "2026-10-28",
+      "balance": 6248000
+    },
+    {
+      "id": "snap_acc_home_2026-10",
+      "accountId": "acc_home",
+      "asOf": "2026-10-28",
+      "balance": 480000000
+    },
+    {
+      "id": "snap_acc_loan_2026-10",
+      "accountId": "acc_loan",
+      "asOf": "2026-10-28",
+      "balance": 211320000
+    },
+    {
+      "id": "snap_acc_kb_2026-11",
+      "accountId": "acc_kb",
+      "asOf": "2026-11-28",
+      "balance": 3020000
+    },
+    {
+      "id": "snap_acc_woori_2026-11",
+      "accountId": "acc_woori",
+      "asOf": "2026-11-28",
+      "balance": 1080000
+    },
+    {
+      "id": "snap_acc_sec_2026-11",
+      "accountId": "acc_sec",
+      "asOf": "2026-11-28",
+      "balance": 18600000
+    },
+    {
+      "id": "snap_acc_isa_2026-11",
+      "accountId": "acc_isa",
+      "asOf": "2026-11-28",
+      "balance": 9850000
+    },
+    {
+      "id": "snap_acc_pension_2026-11",
+      "accountId": "acc_pension",
+      "asOf": "2026-11-28",
+      "balance": 12650000
+    },
+    {
+      "id": "snap_acc_irp_2026-11",
+      "accountId": "acc_irp",
+      "asOf": "2026-11-28",
+      "balance": 6320000
+    },
+    {
+      "id": "snap_acc_home_2026-11",
+      "accountId": "acc_home",
+      "asOf": "2026-11-28",
+      "balance": 480000000
+    },
+    {
+      "id": "snap_acc_loan_2026-11",
+      "accountId": "acc_loan",
+      "asOf": "2026-11-28",
+      "balance": 210800000
+    },
+    {
+      "id": "snap_acc_kb_2026-12",
+      "accountId": "acc_kb",
+      "asOf": "2026-12-12",
+      "balance": 3226000
+    },
+    {
+      "id": "snap_acc_woori_2026-12",
+      "accountId": "acc_woori",
+      "asOf": "2026-12-12",
+      "balance": 1284000
+    },
+    {
+      "id": "snap_acc_sec_2026-12",
+      "accountId": "acc_sec",
+      "asOf": "2026-12-12",
+      "balance": 18940000
+    },
+    {
+      "id": "snap_acc_isa_2026-12",
+      "accountId": "acc_isa",
+      "asOf": "2026-12-12",
+      "balance": 9935000
+    },
+    {
+      "id": "snap_acc_pension_2026-12",
+      "accountId": "acc_pension",
+      "asOf": "2026-12-12",
+      "balance": 12795000
+    },
+    {
+      "id": "snap_acc_irp_2026-12",
+      "accountId": "acc_irp",
+      "asOf": "2026-12-12",
+      "balance": 6392000
+    },
+    {
+      "id": "snap_acc_home_2026-12",
+      "accountId": "acc_home",
+      "asOf": "2026-12-12",
+      "balance": 480000000
+    },
+    {
+      "id": "snap_acc_loan_2026-12",
+      "accountId": "acc_loan",
+      "asOf": "2026-12-12",
+      "balance": 210280000
+    }
+  ]
+}
