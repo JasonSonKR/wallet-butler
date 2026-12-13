@@ -97,7 +97,7 @@ export function Ledger({ onOpenTxn }: { onOpenTxn: (t: Txn) => void }) {
 
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-12">
         <div className="space-y-4 lg:col-span-8">
-          <div className="sticky top-0 z-10 space-y-2 bg-bg/95 pb-1 pt-1 backdrop-blur">
+          <div className="sticky top-[env(safe-area-inset-top,0px)] z-10 space-y-2 bg-bg/95 pb-1 pt-1 backdrop-blur">
             <div className="flex items-center gap-2 rounded-full bg-surface px-4 py-2.5 shadow-soft">
               <Search size={16} className="text-sub" />
               <input

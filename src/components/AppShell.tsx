@@ -89,7 +89,7 @@ export function AppShell({
       </aside>
 
       <div className="md:pl-[248px]">
-        <main className="mx-auto w-full max-w-[1180px] px-5 pb-28 pt-6 md:px-10 md:pb-16 md:pt-8">{children}</main>
+        <main className="mx-auto w-full max-w-[1180px] px-5 pb-[calc(7rem+env(safe-area-inset-bottom,0px))] pt-[calc(1.5rem+env(safe-area-inset-top,0px))] md:px-10 md:pb-16 md:pt-8">{children}</main>
       </div>
 
       {/* 모바일: 5탭 + 가운데 FAB */}

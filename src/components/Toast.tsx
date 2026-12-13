@@ -40,7 +40,7 @@ export function ToastViewport() {
 
   if (!item) return null;
   return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-[92px] z-[60] flex justify-center px-4 md:bottom-8">
+    <div className="pointer-events-none fixed inset-x-0 bottom-[calc(92px+env(safe-area-inset-bottom,0px))] z-[60] flex justify-center px-4 md:bottom-8">
       <div className="toast-in pointer-events-auto flex items-center gap-3 rounded-full bg-ink/95 py-2.5 pl-5 pr-2.5 text-white shadow-lift backdrop-blur">
         <span className="text-[13px]">{item.message}</span>
         {item.actionLabel && item.onAction && (

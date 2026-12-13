@@ -221,7 +221,7 @@ export function Sheet({
         className="absolute inset-0 bg-ink/30 fade-in"
         onClick={onClose}
       />
-      <div className="relative flex max-h-[92vh] w-full flex-col overflow-hidden rounded-t-sheet bg-surface shadow-lift sheet-in sm:max-w-[520px] sm:rounded-sheet">
+      <div className="safe-bottom relative flex max-h-[92vh] w-full flex-col overflow-hidden rounded-t-sheet bg-surface shadow-lift sheet-in sm:max-w-[520px] sm:rounded-sheet">
         {(title || subtitle) && (
           <div className="flex items-start justify-between px-6 pb-2 pt-5">
             <div>
@@ -239,7 +239,7 @@ export function Sheet({
           </div>
         )}
         <div className="min-h-0 flex-1 overflow-y-auto px-6 py-3 no-scrollbar">{children}</div>
-        {footer && <div className="safe-bottom px-6 pb-5 pt-3">{footer}</div>}
+        {footer && <div className="px-6 pb-5 pt-3">{footer}</div>}
       </div>
     </div>
   );
