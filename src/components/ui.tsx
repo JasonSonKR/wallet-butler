@@ -307,7 +307,7 @@ export function WeekBars({
           <div className="flex h-14 w-full items-end justify-center">
             <div
               className={clsx(
-                'w-[22px] rounded-t-[6px] rounded-b-[3px] transition-all',
+                'w-[10px] rounded-[3px] transition-all',
                 i === highlightIndex ? 'bg-lovely' : v > 0 ? 'bg-lovely/30' : 'bg-line',
               )}
               style={{ height: `${v > 0 ? Math.max(10, (v / max) * 100) : 5}%` }}
